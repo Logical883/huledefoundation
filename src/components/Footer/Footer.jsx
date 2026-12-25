@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CONTACT, DEVELOPER_URL, navItems } from "../../data/site";
+import { CONTACT, DEVELOPER_URL, navItems, APPLY_URL, REPORT_URL, STATUS_URL } from "../../data/site";
 
 export default function Footer() {
   return (
@@ -42,6 +42,9 @@ export default function Footer() {
           <h4>Applicants</h4>
           <ul>
             <li><Link to="/application">Application Info</Link></li>
+            <li><a href={APPLY_URL} target="_blank" rel="noopener noreferrer">Apply Now</a></li>
+            <li><a href={STATUS_URL} target="_blank" rel="noopener noreferrer">Track Your Status</a></li>
+            <li><a href={REPORT_URL} target="_blank" rel="noopener noreferrer">Community Service</a></li>
             <li><Link to="/gallery">Gallery</Link></li>
             <li><Link to="/contact">Contact Us</Link></li>
             <li>

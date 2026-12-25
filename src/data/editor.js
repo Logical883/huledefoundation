@@ -257,6 +257,42 @@ export const STORIES = [
 // News items. Same page layout as stories, served at /news/:slug.
 export const NEWS = [
   {
+    slug: "honoured-in-virginia",
+    title: "Kat. John Hulede Honoured in the US for Philanthropy and Education",
+    tag: "News",
+    name: "Johnny Hulede",
+    role: "Founder and CEO, The Hulede Foundation",
+    date: "19 December 2026",
+    summary: "The Opoku Ware School Old Boys' USA DMV Chapter celebrates our Founder's work for students and communities in Ghana.",
+    cover: "/images/stories/honour-wide.jpg",
+    focus: "center 30%",
+    facts: [
+      ["Date", "Saturday, 19 December 2026"],
+      ["Where", "Springfield, Virginia, USA"],
+      ["Honoured by", "Opoku Ware School Old Boys' Association (Akatakyiye), USA DMV Chapter"],
+      ["Occasion", "Black-tie Christmas celebration"],
+    ],
+    lede: "A Giving Spirit Multiplies.",
+    images: [
+      { src: "/images/stories/honour-1.jpg", alt: "Johnny Hulede, second from right, with three others in front of an Akatakyie USA banner" },
+    ],
+    body: [
+      { p: "On Saturday, 19 December 2026, the Akatakyiye USA DMV Chapter of the Opoku Ware School Old Boys' Association held a black-tie Christmas celebration in Springfield, Virginia, in honour of Kat. John Kwabena Hulede (Z7). Alumni and friends from other schools joined the evening." },
+      { img: 0, full: true, caption: "Kat. John Hulede (second from right) at the Akatakyie USA celebration." },
+      { p: "The recognition celebrated his commitment to philanthropy, education and community development, and the Foundation's support for students, schools, vulnerable people and underserved communities." },
+      { p: "Mr. John Hulede and his brother Patrick established The Hulede Foundation in 2018 in memory of their late father, Mr. Patrick Hulede, the first manager of the KNUST University Printing Press." },
+      { p: "According to KNUST, the Foundation awarded scholarships to 674 students from the 2021/2022 to the 2023/2024 academic years, with support of more than GH₵1 million." },
+      { quote: "In May 2025, the Foundation facilitated the donation of 110 laptops and 108 computer desks and chairs to Opoku Ware School, which renamed its refurbished facility the Kat. Johnny Hulede (Z7) IT Centre." },
+      { p: "Beyond scholarships, the Foundation has donated desks and chairs to basic schools in the Kumasi Metropolis and provided boreholes and water reservoirs, including for the Amakom Cluster of Schools." },
+      { p: "Congratulations to our Founder and CEO on this well deserved recognition." },
+    ],
+    gallery: [],
+    href: "https://www.ghanaweb.com/blogs/xorlali/Kat-John-Hulede-honoured-in-US-for-outstanding-philanthropy-and-contribution-to-education-in-Ghana-21893",
+    ctaTitle: "Read the blog",
+    ctaText: "Read the full article by Esther Xorlali Kugbey on GhanaWeb.",
+    ctaLabel: "Read on GhanaWeb",
+  },
+  {
     slug: "meeting-with-honorables",
     title: "Meeting With Honorables: Our Founder Pays Homage to the Asantehene",
     tag: "News",
