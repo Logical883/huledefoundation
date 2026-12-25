@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import PageShell from "../components/PageShell";
-import { APPLY_URL, APPLICATION, REPORT_URL } from "../data/site";
+import { APPLY_URL, APPLICATION, REPORT_URL, STATUS_URL } from "../data/site";
 import images from "../data/images";
 
 const requirements = [
@@ -46,10 +46,11 @@ export default function Application() {
           <div>
             <p className="crumbs crumbs-light"><Link to="/">Home</Link><span>/</span>Application Info</p>
             <p className="gsa-eyebrow">{APPLICATION.year} Scholarship</p>
-            <h1>Applications for {APPLICATION.year} are opening.</h1>
+            <h1>Applications for {APPLICATION.year} are open.</h1>
             <p className="page-lede">The Hulede Foundation, in partnership with KNUST, offers a one-year scholarship to brilliant but needy students. See who can apply, what to submit and when.</p>
             <div className="gsa-actions">
               <a className="gsa-btn primary" href={APPLY_URL} target="_blank" rel="noopener noreferrer">Apply Now</a>
+              <a className="gsa-btn ghost" href={STATUS_URL} target="_blank" rel="noopener noreferrer">Track your status</a>
               <a className="gsa-btn ghost" href="#requirements">Requirements</a>
             </div>
           </div>
@@ -185,10 +186,11 @@ export default function Application() {
                 ))}
               </div>
               <p className="section-body">
-                Former applicants submit community service evidence on the designated report form. Renewal depends on that record.
+                Former applicants submit community service evidence through the community service page on the scholarship portal. Renewal depends on that record.
               </p>
               <div className="portal-actions" style={{ marginTop: 18 }}>
                 <a className="btn btn-primary" href={REPORT_URL} target="_blank" rel="noopener noreferrer">Submit service report</a>
+                <a className="btn btn-outline" href={STATUS_URL} target="_blank" rel="noopener noreferrer">Track your status</a>
               </div>
             </div>
           </div>

@@ -1,5 +1,6 @@
-export const APPLY_URL = "https://forms.gle/5fv4RGFL9gX95QYQ9";
-export const REPORT_URL = "https://forms.gle/WQGC3LJrTnmkvTra7";
+export const APPLY_URL = "https://hulede-scholarship-portal.vercel.app/scholarship";
+export const REPORT_URL = "https://hulede-scholarship-portal.vercel.app/community-service";
+export const STATUS_URL = "https://hulede-scholarship-portal.vercel.app/status";
 export const CHECKIN_URL = "https://hulede-checkin.vercel.app/";
 export const FORMSPREE_URL = "https://formspree.io/f/mldpjqqp";
 export const DEVELOPER_URL = "https://albertportfolio-rho.vercel.app/";

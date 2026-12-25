@@ -48,7 +48,7 @@ export default function Story({ news = false }) {
               if (b.quote) return <blockquote key={i} data-animate>{b.quote}</blockquote>;
               const img = story.images[b.img];
               return (
-                <figure key={i} data-animate>
+                <figure key={i} className={b.full ? "full" : undefined} data-animate>
                   <img src={img.src} alt={img.alt} loading="lazy" />
                   {b.caption && <figcaption>{b.caption}</figcaption>}
                 </figure>
@@ -65,11 +65,11 @@ export default function Story({ news = false }) {
 
             <div className="story-cta" data-animate>
               <div>
-                <h3>See the original post</h3>
-                <p>Read the full story, view more photos and join the conversation on Facebook.</p>
+                <h3>{story.ctaTitle || "See the original post"}</h3>
+                <p>{story.ctaText || "Read the full story, view more photos and join the conversation on Facebook."}</p>
               </div>
               <a className="gsa-btn primary" href={story.href} target="_blank" rel="noopener noreferrer">
-                View on Facebook <ExternalLink size={16} style={{ marginLeft: 8 }} />
+                {story.ctaLabel || "View on Facebook"} <ExternalLink size={16} style={{ marginLeft: 8 }} />
               </a>
             </div>
 

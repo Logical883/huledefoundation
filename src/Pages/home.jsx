@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import PageShell from "../components/PageShell";
-import { APPLY_URL, APPLICATION, REPORT_URL } from "../data/site";
+import { APPLY_URL, APPLICATION, REPORT_URL, STATUS_URL } from "../data/site";
 import { STORIES, NEWS } from "../data/editor";
 import images from "../data/images";
 
@@ -208,6 +208,27 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="portal-section alt" id="appreciation">
+        <div className="portal-container">
+          <div className="section-head center" data-animate>
+            <p className="section-label">Watch</p>
+            <h2 className="section-title">Appreciation Video</h2>
+            <div className="section-rule center" />
+            <p className="section-lede">A message of thanks from The Hulede Foundation @ KNUST.</p>
+          </div>
+          <div className="video-frame" data-animate>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/knrKfsBiLX8"
+              title="Appreciation Video, The Hulede Foundation @ KNUST"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
       <section className="portal-section alt">
         <div className="portal-container">
           <div className="section-head" data-animate>
@@ -341,12 +362,13 @@ export default function Home() {
         <div className="portal-container">
           <div className="closing-cta" data-animate>
             <p className="section-label" style={{ color: "#e6cf7a" }}>Ready to apply?</p>
-            <h2>Applications for 2026/2027 open soon.</h2>
+            <h2>Applications for 2026/2027 are open.</h2>
             <p>
               Applications run from 25 December 2026 to 13 February 2027. Read the guidelines, prepare your documents, and write to us if anything is unclear.
             </p>
             <div className="portal-actions">
               <a className="btn btn-white" href={APPLY_URL} target="_blank" rel="noopener noreferrer">Apply Now</a>
+              <a className="btn btn-ghost" href={STATUS_URL} target="_blank" rel="noopener noreferrer">Track your status</a>
               <Link className="btn btn-ghost" to="/contact">Contact</Link>
             </div>
           </div>
