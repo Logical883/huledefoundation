@@ -216,7 +216,7 @@ export default function Home() {
             <div className="section-rule center" />
             <p className="section-lede">A message of thanks from The Hulede Foundation @ KNUST.</p>
           </div>
-          <div className="video-frame" data-animate>
+          <div className="video-frame">
             <iframe
               src="https://www.youtube-nocookie.com/embed/knrKfsBiLX8"
               title="Appreciation Video, The Hulede Foundation @ KNUST"
