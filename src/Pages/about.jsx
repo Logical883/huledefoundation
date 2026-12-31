@@ -78,6 +78,34 @@ export default function About() {
         </div>
       </section>
 
+      <section className="portal-section" id="tribute" style={{ paddingTop: 0 }}>
+        <div className="portal-container feature-split">
+          <div className="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/KyUoIJbsQ5I"
+              title="John Hulede Z7 Tribute, Akatakyie DMV"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <div className="feature-copy" data-animate>
+            <p className="section-label">Tribute</p>
+            <h2 className="section-title" style={{ fontSize: "clamp(2rem, 4vw, 2.7rem)" }}>
+              Akatakyie DMV pays tribute to our Founder.
+            </h2>
+            <div className="section-rule" />
+            <p className="section-body">
+              The Opoku Ware School Old Boys' USA DMV Chapter honoured Kat. John Hulede (Z7) for his commitment to philanthropy, education and community development.
+            </p>
+            <p className="section-body">
+              <Link className="read-more" to="/news/honoured-in-virginia">Read about the honour</Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="portal-section alt">
         <div className="portal-container">
           <div className="stat-row">
